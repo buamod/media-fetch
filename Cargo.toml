@@ -1,0 +1,9 @@
+[package]
+name = "media-fetch"
+version = "0.1.0"
+edition = "2021"
+description = "A small Rust CLI wrapper around yt-dlp for public/authorized media"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
